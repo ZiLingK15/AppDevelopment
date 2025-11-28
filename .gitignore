@@ -1,0 +1,13 @@
+# Logs
+logs/
+*.log
+
+# Email logs
+logs/emails.log
+
+# Uploads
+uploads/
+
+# Config (if sensitive)
+# config/email.php
+
